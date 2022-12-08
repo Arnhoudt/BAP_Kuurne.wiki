@@ -1,4 +1,3 @@
-# Reading RFID tags
 ## What are the tags used for
 I want to be able to distinguish bottles using RFID tags. These will be placed at the bottom of the bottle. I will use an Arduino and an RFID reader to send the ID's using the serial communication.
 
