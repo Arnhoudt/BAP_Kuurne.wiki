@@ -5,3 +5,6 @@ To open and close the door I will use a servo. This servo rotates between 0 deg 
 ## The solution
 
 I could buy a better servo but there was something better. I chose the servo because I was cheap not because I want to control the position accurately. So I could search for alternatives. In theory every motor would work as long as there was a physical start and end blocking element. But every motor I had, favored rmp over torqe except a cheap 2 euro stepper motor I had lying around. And that is how it became the new way of opening the door.
+
+## The execution
+Using the help of https://docs.arduino.cc/learn/electronics/servo-motors I could test the stepper motor. It appeared to be working so I used some glue removal to swap out the servo and screw the stepper motor to a pice of wood and glue it in place.
