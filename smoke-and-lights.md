@@ -1,0 +1,3 @@
+## The feedback
+
+During the testing moment I received the feedback that my machine feels like a glorified glass container -awwch-. One of the reasons might be the lack of lights and "fancy" elements. I obviously had to change something but I did not want it to turn into a neon light show. I could use a led strip to light up the whole machine with a warm yellow light when a bottle enters the machine, so I did. The second idea was a little more experimental. I would use a high frequency vibrating membrane to create a small layer of smoke on the water before the bottle drops down.
