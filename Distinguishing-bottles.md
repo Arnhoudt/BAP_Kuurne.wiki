@@ -14,4 +14,4 @@ Another way would be to track all the bottles with a camera above the pool if a 
 This is the same system that shops like Decathlon use, to make checking out items easier. Every bottle would have a tag at a certain place and be placed on a scanner. This would come with the cost of a reader and as many rfid tags as there are bottle. But creating new bottles would be easy.
 
 ## My choice
-After consideration of all the options, the ease and reliability of the rfid tags makes this my prefered choice.
+After consideration of all the options, the ease and reliability of the rfid tags makes this my preferred choice.
